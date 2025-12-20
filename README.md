@@ -65,6 +65,5 @@ Practicar buenas prácticas de organización de código.
 Este proyecto está bajo la licencia MIT. Puedes usarlo, modificarlo y distribuirlo libremente.
 
 ## Referencia IA
-ttps://copilot.microsoft.com/chats/q3po2DWq5wbuD7puoYpso
-
+https://copilot.microsoft.com/chats/q3po2DWq5wbuD7puoYpso
 
