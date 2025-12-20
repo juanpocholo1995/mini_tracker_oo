@@ -40,18 +40,22 @@ Interactúa con el sistema para crear y gestionar tus tareas.
 ##📖 Ejemplo de uso
 
 ``` python
-from mini_tracker import Tracker, Task
+from mini_tracker import Tracker
 
-# Crear un tracker
 tracker = Tracker()
 
-# Agregar tareas
-tracker.add_task(Task("Estudiar Python", "En progreso"))
-tracker.add_task(Task("Hacer ejercicio", "Pendiente"))
+tracker.iniciar_tarea("Iniciar tarea")
+tracker.detener_tarea(2.5)
+tracker.detener_tarea(1.5)
 
-# Listar tareas
-tracker.list_tasks()
+total = tracker.consultar_total()
+print(f"Tiempo total acumulado: {total} horas"))
 ```
+### Impresion de la terminal 
+
+<img width="706" height="287" alt="image" src="https://github.com/user-attachments/assets/d96e5c43-3196-4ede-887c-5cf6f8c942a7" />
+
+
 🎯 Objetivo del proyecto
 Este proyecto busca ser un ejemplo didáctico para aprender:
 
